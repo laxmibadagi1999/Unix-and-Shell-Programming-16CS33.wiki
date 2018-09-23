@@ -1,6 +1,6 @@
 Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 ## command:fuser
-Description 
+ 
 ## command option:
 
 ### -v,--verbose
@@ -13,16 +13,19 @@ ACCESS shows how the process accesses the file.verbose mode also show when a par
 ### -V,--version
 
 Description 
+
 Display version information .
 
 ### -4,--ipv4
 
 Description 
+
 search only for IPv4 sockets .this option must not be used with the -6 option and only has an effect with tcp and udp namespaces .
 
 ### -6,--ipv6
 
 Description 
+
 search only for IPv6 sockets .this option must not be used with the -4 option and only  has an effect with tcp and udp.
 
 
