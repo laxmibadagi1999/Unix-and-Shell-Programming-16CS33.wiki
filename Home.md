@@ -27,13 +27,13 @@ Description
 search only for IPv4 sockets .this option must not be used with the -6 option and only has an effect with tcp and udp namespaces .
 
 
-![screenshot 14](https://user-images.githubusercontent.com/43365399/48750513-6f8bec00-eca5-11e8-96ff-56e672b7b48f.png)
-### -6,--ipv6
-
 Description 
 
 search only for IPv6 sockets .this option must not be used with the -4 option and only  has an effect with tcp and udp.
 
+
+![screenshot 14](https://user-images.githubusercontent.com/43365399/48750513-6f8bec00-eca5-11e8-96ff-56e672b7b48f.png)
+### -6,--ipv6
 
 
 
