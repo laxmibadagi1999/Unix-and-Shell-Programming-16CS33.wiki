@@ -25,6 +25,7 @@ Description
 
 search only for IPv4 sockets .this option must not be used with the -6 option and only has an effect with tcp and udp namespaces .
 
+
 ### -6,--ipv6
 
 Description 
