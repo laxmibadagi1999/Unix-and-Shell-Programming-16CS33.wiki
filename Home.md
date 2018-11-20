@@ -9,6 +9,7 @@ Description
 
 verbose mode .processes are shown in ps-like style .the fields PID,USER  and COMMAND are similar to ps 
 ACCESS shows how the process accesses the file.verbose mode also show when a particular  is being access as a mount point, knfs export or swap file .in this case kernel is shown instead of the PID .
+![screenshot 16](https://user-images.githubusercontent.com/43365399/48750438-16bc5380-eca5-11e8-8e57-a7088584cade.png)
 
 ### -V,--version
 
